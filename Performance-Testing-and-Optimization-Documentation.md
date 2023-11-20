@@ -1,5 +1,3 @@
-# Performance Testing and Optimization Documentation
-
 ## Introduction
 
 This document outlines the process of performance testing and optimizing the Crypto tracker application. The primary objective is to measure Requests Per Second (RPS) using k6, identify bottlenecks, and implement optimizations to enhance the server's RPS.
