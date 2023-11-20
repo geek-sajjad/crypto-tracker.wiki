@@ -21,7 +21,7 @@ Validate the server's ability to handle 900 requests per second under the condit
 - **Max Virtual Users**: 500
 - **Target RPS**: 900
 - **Stages**: 5
-- **Script**: [k6/request-rate.js](./k6/script.js)
+- **Script**: [k6/request-rate.js](#1-system-throughput-rps-script)
 
 #### Results
 
@@ -50,7 +50,7 @@ Achieve the maximum number of concurrent requests (VUs) that a server can handle
 - **Duration**: 30s
 - **VUS**: 500
 - **Thresholds**: `rate<0.01`, `p(95)<1000`
-- **Script**: [k6/concurrent.js](./k6/script.js)
+- **Script**: [k6/concurrent.js](#2-critical-concurrent-request)
 
 #### Results
 
